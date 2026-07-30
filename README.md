@@ -47,46 +47,7 @@ A Machine Learning project that predicts diamond prices from their physical char
     - An **R² score of 0.8503** means the model explains approximately **85.03%** of the variation in diamond prices.
 
 
-  2. Random Forest Regressor ✅
-
-  The final model used for deployment.
-
-  Hyperparameters
-  n_estimators = 252
-  max_depth = None
-  max_features = None
-  Performance
-  Metric	Score
-  MAE	183.69
-  RMSE	334.94
-  R² Score	0.9833
-
-  The Random Forest model significantly outperformed Linear Regression by capturing non-linear interactions between features.
-
-  📈 Model Evaluation Metrics
-  Mean Absolute Error (MAE)
-
-  Average prediction error measured in dollars.
-
-  Lower is better.
-
-  Root Mean Squared Error (RMSE)
-
-  Measures prediction error while penalizing large mistakes.
-
-  Lower is better.
-
-  R² Score
-
-  Measures how well the model explains the variance in the target variable.
-
-  1.0 → Perfect prediction
-  0.0 → Poor prediction
-
-  The Random Forest model achieved an R² Score of 0.9833, indicating excellent predictive performance.
-
-💻
-
+  
 ### 📌 Next Steps
 
 - Improve model performance
