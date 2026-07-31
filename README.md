@@ -47,6 +47,30 @@ A Machine Learning project that predicts diamond prices from their physical char
     - An **R² score of 0.8503** means the model explains approximately **85.03%** of the variation in diamond prices.
 
 
+## 🔄 Model Improvement
+
+After evaluating the initial **Linear Regression** model, its predictive performance was found to be insufficient for accurately estimating diamond prices. Since the relationship between a diamond's characteristics and its price is highly non-linear, a **Random Forest Regressor** was implemented as an alternative model.
+
+The Random Forest model significantly outperformed the Linear Regression model, achieving much better prediction accuracy and overall evaluation metrics. Therefore, the Random Forest model was selected as the final model for the application.
+
+---
+
+## 📊 Model Comparison
+
+| Model                   | Status                                                                               |
+| ----------------------- | ------------------------------------------------------------------------------------ |
+| Linear Regression       | Baseline model with relatively low predictive performance.                           |
+| Random Forest Regressor | Final selected model due to substantially higher accuracy and better generalization. |
+
+---
+
+## 💾 Trained Model
+
+The application uses a trained **Random Forest Regressor** saved as a `.joblib` file for inference in the Streamlit application.
+
+> **Note:** The trained `.joblib` file is **not included in this GitHub repository** because its size exceeds GitHub's **100 MB maximum file size limit** for regular repositories.
+
+To reproduce the model, run the training notebook (`Diamond_RandomForest_prediction.ipynb`) or the corresponding training script. This will generate the `.joblib` file locally, which can then be used with the Streamlit application.
 
 
   
