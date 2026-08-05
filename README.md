@@ -76,22 +76,36 @@ To reproduce the model, run the training notebook (`Diamond_RandomForest_predict
   
 ### 📌 Next Steps
 
-- Improve model performance
-- Add model evaluation metrics
-- Deploy the application
-- Update documentation
+- Deploy the Streamlit application to Streamlit Community Cloud
+- Improve the user interface and user experience
+- Add feature importance and model interpretability (SHAP)
+- Implement batch prediction using CSV uploads
+- Integrate an AI chatbot to explain predictions and answer diamond-related queries
+- Optimize the Random Forest model through further hyperparameter tuning
+- Add input validation and error handling in the application
+- Include screenshots and a live demo link in the README
+- Write unit tests for preprocessing and prediction functions
+- Containerize the application using Docker for easier deployment
 
 ## Project Structure
 
 ```
 .
-├── data_cleaning.py
-├── linear_regression.py
-├── app.py (in progress)
+## Project Structure
+
+```text
+Diamond-Price-Prediction/
+│
+├── Data_cleaning.ipynb              # Data cleaning and preprocessing
+├── Price_prediction.ipynb           # Model training and evaluation
+├── streamlit_app.py                 # Streamlit prediction app
+├── rf_diamond_price.joblib          # Trained Random Forest model
+├── requirements.txt                 # Project dependencies
 ├── README.md
+
 ```
           Overall Architecture
-          
+
                     User
                       │
         ┌─────────────┴─────────────┐
