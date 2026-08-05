@@ -90,3 +90,24 @@ To reproduce the model, run the training notebook (`Diamond_RandomForest_predict
 ├── app.py (in progress)
 ├── README.md
 ```
+          Overall Architecture
+          
+                    User
+                      │
+        ┌─────────────┴─────────────┐
+        │                           │
+        ▼                           ▼
+ Diamond Input                 Chat Question
+        │                           │
+        ▼                           ▼
+ Ordinal Encoding             Conversation History
+        │                           │
+        ▼                           ▼
+ Feature Engineering          Groq API
+        │                           │
+        ▼                           ▼
+ Random Forest               LLM Response
+        │                           │
+        └─────────────┬─────────────┘
+                      ▼
+              Streamlit Interface
